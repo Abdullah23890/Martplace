@@ -1,0 +1,105 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.sticky-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1020; /* z-index high rakhna zaroori hai */
+    box-shadow: 0 3px 7px gold; /* optional: shadow for better look */
+}
+
+.no-padding {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.bg-custom-header{
+    background-color: black;
+    justify-content: center;
+}
+
+.nav-markque{
+    font-family: Arial narrow;
+    font-weight: bolder;
+    justify-content: center;
+
+}
+
+.nav-link:hover{
+color: navy;
+text-decoration: underline;
+}
+
+.bg-custom-nav {
+  background-color: orangered;
+}
+
+#logo-main {
+  height: 3rem;
+  width: auto;
+  max-width: 100%;
+}
+
+#search-bar {
+  height: 2.5rem;
+  outline: none;
+  padding-left: 10px;
+  border-radius: 20px;
+  border: none;
+}
+
+#search-bar:hover {
+  background-color: bisque;
+}
+
+#cart-nav {
+  height: 2rem;
+  width: 2rem;
+}
+
+a{
+    text-decoration: none;
+}
+
+.image-show{
+    width: 100%;
+    padding: 2px;
+    border-radius: 10px;
+    height: 100%;
+}
+
+.image-show:hover{
+    box-shadow: 0px 10px 20px orangered;
+}
+
+label{
+    color: navy;
+    font-size: 1.2rem;
+    font-weight: bolder;
+}
+
+input{
+    outline: none;
+    margin-top: 10px;
+    border: 2px solid navy;
+    padding-left: 5px;
+}
+
+.input:active{
+    background-color: bisque;
+}
+
+.back-home-btn{
+    border: 1px solid orange;
+}
+
+.back-home-btn:hover{
+    background-color: orangered;
+}

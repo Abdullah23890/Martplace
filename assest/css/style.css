@@ -1,0 +1,183 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.sticky-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1020; /* z-index high rakhna zaroori hai */
+    box-shadow: 0 3px 7px gold; /* optional: shadow for better look */
+}
+
+.no-padding {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.bg-custom-header{
+    background-color: black;
+    justify-content: center;
+}
+
+.nav-markque{
+    font-family: Arial narrow;
+    font-weight: bolder;
+    justify-content: center;
+
+}
+
+.nav-link:hover{
+color: navy;
+text-decoration: underline;
+}
+
+.bg-custom-nav {
+  background-color: orangered;
+}
+
+#logo-main {
+  height: 3rem;
+  width: auto;
+  max-width: 100%;
+}
+
+#search-bar {
+  height: 2.5rem;
+  outline: none;
+  padding-left: 10px;
+  border-radius: 20px;
+  border: none;
+}
+
+#search-bar:hover {
+  background-color: bisque;
+}
+
+#cart-nav {
+  height: 2rem;
+  width: 2rem;
+}
+
+.bg-custom-advertise{
+    background-color: lightcoral;
+}
+
+a{
+    text-decoration: none;
+}
+
+  .category-head{
+    color: navy;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    margin-top: 2rem;
+    padding: 3px;
+     font-weight: bolder;
+    text-shadow: 0px 0px 0px 1000px orange;
+  }
+
+  .category-head:hover{
+    color: blue;
+    font-weight: bolder;
+    text-shadow: 0px 0px 0px 1000px orange;
+  }
+
+  .category-watch{
+    box-shadow: 0px 5px 10px rgb(206, 172, 108);
+  }
+
+  .category-watch:hover{
+    zoom: 1.1;
+    box-shadow: 0px 5px 10px palevioletred;
+  }
+
+  .show-category-button:hover{
+    background-color: lavenderblush;
+  }
+
+.product-vaskot-index-img-1{
+  background-color: none;
+  box-shadow: 0px 3px 8pc rgb(240, 188, 188);
+}
+
+.product-vaskot-index-img-1:hover{
+  box-shadow: 0px 0px 100px navy;
+}
+
+.product-vaskot-index-img-2{
+ box-shadow: 0px 3px 8pc rgb(240, 188, 188);
+  background-color: none;
+}
+
+.product-vaskot-index-img-2:hover{
+  box-shadow: 0px 0px 100px navy;
+}
+
+.product-vaskot-index-img-3{
+  box-shadow: 0px 3px 8pc rgb(240, 188, 188);
+  background-color: none;
+}
+
+.product-vaskot-index-img-3:hover{
+  box-shadow: 0px 0px 100px navy;
+}
+
+.product-vaskot-index-img-4{
+  box-shadow: 0px 3px 8pc rgb(240, 188, 188);
+  background-color: none;
+}
+
+.product-vaskot-index-img-4:hover{
+  box-shadow: 0px 0px 100px navy;
+}
+
+.product-index-name{
+  font-size: 1.3rem;
+  font-family: cursive;
+  color: navy;
+  font-weight: bolder;
+}
+
+/* start footer */
+
+  /* Common styles for both buttons */
+#scrollToTopBtn, #whatsappbuttonbottom {
+  display: none; /* Hidden by default */
+  position: fixed;
+  right: 10px;
+  z-index: 99;
+  font-size: 20px;
+  border: none;
+  outline: none;
+  background-color: orange;
+  color: navy;
+  cursor: pointer;
+  padding: 12px 18px;
+  text-align: center;
+  border-radius: 5px;
+}
+
+
+/* Scroll to top button above */
+#scrollToTopBtn {
+  bottom: 72px;
+}
+
+/* WhatsApp button below */
+#whatsappbuttonbottom {
+  bottom: 15px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body{
+  padding-bottom: 10rem;
+}

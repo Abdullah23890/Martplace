@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>e-commerce store</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assest/css/style.css">
+</head>
+<body>
+  <div class="container-fluid">
+    <div class="row text-light fs-5 bg-custom-header">
+      <marquee behavior="smooth" direction="linear" class="nav-markque p-2">
+        🚚 Free Delivery all across Pakistan 🇵🇰
+        <span class="ps-5 ms-5">⚡ FLASH SALE IS LIVE! ⚡</span>
+        <span class="ps-5 ms-5">We Deliver what we show 📷 🤝</span>
+      </marquee>
+    </div>
+  </div>
+  </div>
+<div class="container-fluid sticky-navbar">
+  <div class="row align-items-center bg-custom-nav px-2 py-2">
+    
+    <!-- Logo -->
+    <div class="col-6 col-md-3 text-start fs-5 text-light">
+      <!-- <img src="assest/img/logo-main.jfif" alt="logo-main" id="logo-main"> -->
+       All in one solution
+    </div>
+    
+    <!-- Search Bar -->
+    <div class="col-12 col-md-6 mt-2 mt-md-0">
+      <div class="search w-100">
+        <input
+          type="search"
+          placeholder="Find your favorite items..."
+          id="search-bar"
+          class="w-100"
+        >
+      </div>
+    </div>
+
+    <!-- Login Icon -->
+    <div class="col-6 col-md-3 align-items-center text-end mt-2 mt-md-0">
+      <a href="login.html" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Login">
+        <img src="assest/icon/login icon.png" id="cart-nav" alt="login page">
+      </a>
+       <a href="#" class="ms-3" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Add to Cart">
+        <img src="assest/icon/cart-nav.png" id="cart-nav" alt="login page">
+      </a>
+    </div>
+
+  </div>
+</div>
+
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-12 col-sm-9 no-padding">
+        <a href="#">
+          <img src="assest/img/hero-index-img.png" class="img-fluid" style="width: 100%;" alt="">
+        </a>
+      </div>
+
+      <!-- 2 Column (Advertise / Qr code ) -->
+      <div class="d-none d-sm-block col-sm-3">
+        <img src="assest/img/advertise-photo-1.png" id="ad-img" style="width: 100%;" alt="">
+      </div>
+    </div>
+  </div>
+  <!-- category section -->
+  <div class="container">
+    <p class="fs-2 text-start category-head">
+      Categories
+    </p>
+    <div class="row align-items-center text-center p-3 mt-4 my-2">
+      <div class="col-6 col-sm-6 col-md-4 col-lg-2 category-watch py-3 my-3">
+        <a href="#">
+          <img src="assest/icon/watch.png" id="category-img" alt="">
+          <br>
+          <p class="fs-6 pt-4 text-primary">Watch</p>
+        </a>
+      </div>
+      <div class="col-6 col-sm-6 col-md-4 col-lg-2 category-watch py-3 my-3">
+        <a href="#">
+          <img src="assest/icon/perfume-icon.png" id="category-img" alt="">
+          <br>
+          <p class="fs-6 pt-4 text-primary">Perfume</p>
+        </a>
+      </div>
+      <div class="col-6 col-sm-6 col-md-4 col-lg-2 category-watch py-3 my-3">
+        <a href="#">
+          <img src="assest/icon/t-shart-icon.png" id="category-img" alt="">
+          <br>
+          <p class="fs-6 pt-4 text-primary">Men's Wear</p>
+        </a>
+      </div>
+      <div class="col-6 col-sm-6 col-md-4 col-lg-2 category-watch py-3 my-3">
+        <a href="#">
+          <img src="assest/icon/shoes-icon.png" id="category-img" alt="">
+          <br>
+          <p class="fs-6 pt-4 text-primary">Shoes</p>
+        </a>
+      </div>
+      <div class="col-6 col-sm-6 col-md-4 col-lg-2 category-watch py-3 my-3">
+        <a href="#">
+          <img src="assest/icon/glasses-icon.png" id="category-img" alt="">
+          <br>
+          <p class="fs-6 pt-4 text-primary">Glasses</p>
+        </a>
+      </div>
+      <div class="col-6 col-sm-6 col-md-4 col-lg-2 category-watch py-3 my-3">
+        <a href="#">
+          <img src="assest/icon/ring-icon.png" id="category-img" alt="">
+          <br>
+          <p class="fs-6 pt-4 text-primary">Ring</p>
+        </a>
+      </div>
+      <div class="col-6 col-sm-6 col-md-4 col-lg-2 category-watch py-3 my-3">
+        <a href="#">
+          <img src="assest/icon/ladies-bag.png" id="category-img" alt="">
+          <br>
+          <p class="fs-6 pt-4 text-primary">Ladies Bag</p>
+        </a>
+      </div>
+      <div class="col-6 col-sm-6 col-md-4 col-lg-2 category-watch py-3 my-3">
+        <a href="#">
+          <img src="assest/icon/phone-icon.png" id="category-img" alt="">
+          <br>
+          <p class="fs-6 pt-4 text-primary">Mobile Case</p>
+        </a>
+      </div>
+      <div class="col-6 col-sm-6 col-md-4 col-lg-2 category-watch py-3 my-3">
+        <a href="#">
+          <img src="assest/icon/headphone-icon.png" id="category-img" alt="">
+          <br>
+          <p class="fs-6 pt-4 text-primary">Headphones</p>
+        </a>
+      </div>
+      <div class="col-6 col-sm-6 col-md-4 col-lg-2 category-watch py-3 my-3">
+        <a href="#">
+          <img src="assest/icon/jewelery-icon.png" id="category-img" alt="">
+          <br>
+          <p class="fs-6 pt-4 text-primary">Jewelery</p>
+        </a>
+      </div>
+      <div class="col-6 col-sm-6 col-md-4 col-lg-2 category-watch py-3 my-3">
+        <a href="#">
+          <img src="assest/icon/toys-icon.png" id="category-img" alt="">
+          <br>
+          <p class="fs-6 pt-4 text-primary">Toys</p>
+        </a>
+      </div>
+      <div class="col-6 col-sm-6 col-md-4 col-lg-2 category-watch py-3 my-3">
+        <a href="#">
+          <img src="assest/icon/sell-all-categories.png" id="category-img" alt="">
+          <br>
+          <p class="fs-6 pt-4 text-primary">See All Categories</p>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <p class="fs-4 text-start mt-5" style="color: navy;">
+      Flash Sale
+    </p>
+  </div>
+  <div class="container p-3" style="background-color: lightblue;">
+    <div class="d-flex justify-content-between align-items-center">
+      <div class="sale-now">
+        <p class="fs-6 fw-bold text-dark pt-1">On Sale Now</p>
+      </div>
+      <div class="show-cate">
+        <button type="button" class="btn text-dark show-category-button" style="border: 1px solid navy;">
+          <i class="bi bi-arrow-right"></i>Shop All Product
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="row p-3 justify-content-between text-center bg-sale-product">
+           <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-1">
+        <a href="index-product-sendle.html">
+    <img src="assest/img/product-img-1.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Attitude Mens Stylish Sendle</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:3,999</div>
+    <div class="text-start text-muted fs-6 me-1">140 Sold</div>
+    </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-2">
+        <a href="">
+    <img src="assest/img/product-img-2.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Mens Waskot Special for men</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:1,999</div>
+    <div class="text-start text-muted fs-6 me-1">14 Sold</div>
+    </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-3">
+        <a href="">
+    <img src="assest/img/product-img-3.webp" style="width: 100%;" alt="product-sale-img"> 
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Modern Sun Glasses</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:999</div>
+    <div class="text-start text-muted fs-6 me-1">200 Sold</div>
+    </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-4.webp" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Young Mens Jeans</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:1,499</div>
+    <div class="text-start text-muted fs-6 me-1">99 Sold</div>
+    </div>
+        </a>
+      </div>
+            <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-5.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Perfume Attractive Smell</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:2,499</div>
+    <div class="text-start text-muted fs-6 me-1">999 Sold</div>
+    </div>
+        </a>
+      </div>
+            <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-6.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Ladies Purs</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:1,399</div>
+    <div class="text-start text-muted fs-6 me-1">79 Sold</div>
+    </div>
+        </a>
+      </div>
+            <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-7.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Jewelery special for girls/women </p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:2,199</div>
+    <div class="text-start text-muted fs-6 me-1">949 Sold</div>
+    </div>
+        </a>
+      </div>
+            <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-8.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Ring [Friend's / Engagement]</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:1,199</div>
+    <div class="text-start text-muted fs-6 me-1">37 Sold</div>
+    </div>
+        </a>
+      </div>
+            <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-9.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Ladies Sleeper</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:999</div>
+    <div class="text-start text-muted fs-6 me-1">192 Sold</div>
+    </div>
+        </a>
+      </div>
+            <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-10.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Sport Shoes suitable boys & girls</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:2,399</div>
+    <div class="text-start text-muted fs-6 me-1">239 Sold</div>
+    </div>
+        </a>
+      </div>
+            <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-11.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Smart Watch Bluetooth Connect</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:4,999</div>
+    <div class="text-start text-muted fs-6 me-1">345 Sold</div>
+    </div>
+        </a>
+      </div>
+            <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-12.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Couple & Friends Watch</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:2,999</div>
+    <div class="text-start text-muted fs-6 me-1">3454 Sold</div>
+    </div>
+        </a>
+      </div>
+            <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-13.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Phone Case</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:899</div>
+    <div class="text-start text-muted fs-6 me-1">245 Sold</div>
+    </div>
+        </a>
+      </div>
+            <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-14.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">C-type Cabel androide/iphone</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:499</div>
+    <div class="text-start text-muted fs-6 me-1">1003 Sold</div>
+    </div>
+        </a>
+      </div>
+            <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-15.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Headphones</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:3,799</div>
+    <div class="text-start text-muted fs-6 me-1">39 Sold</div>
+    </div>
+        </a>
+      </div>
+            <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-16.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Kids Toys</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:3,499</div>
+    <div class="text-start text-muted fs-6 me-1">56 Sold</div>
+    </div>
+        </a>
+      </div>
+                  <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-17.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Men's Wallet</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:999</div>
+    <div class="text-start text-muted fs-6 me-1">560 Sold</div>
+    </div>
+        </a>
+      </div>
+                  <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-18.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Auto W/M Cover</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:1,499</div>
+    <div class="text-start text-muted fs-6 me-1">236 Sold</div>
+    </div>
+        </a>
+      </div>
+                  <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-19.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Speaker 2 pair</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:2,749</div>
+    <div class="text-start text-muted fs-6 me-1">975 Sold</div>
+    </div>
+        </a>
+      </div>
+                  <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-20.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Lipstick matt best Quality</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:689</div>
+    <div class="text-start text-muted fs-6 me-1">56 Sold</div>
+    </div>
+        </a>
+      </div>
+                  <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-21.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Sofa single set</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:22,499</div>
+    <div class="text-start text-muted fs-6 me-1">23 Sold</div>
+    </div>
+        </a>
+      </div>
+                  <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-22.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Sofa with Table room set</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:32,499</div>
+    <div class="text-start text-muted fs-6 me-1">565 Sold</div>
+    </div>
+        </a>
+      </div>
+                  <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-23.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Room showcase Wood</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:35,999</div>
+    <div class="text-start text-muted fs-6 me-1">5 Sold</div>
+    </div>
+        </a>
+      </div>
+                  <div class="col-6 col-md-6 col-lg-3 my-4 product-vaskot-index-img-4">
+        <a href="">
+    <img src="assest/img/product-img-24.png" style="width: 100%;" alt="product-sale-img">
+    <br>
+    <p class="fs-6 text-dark text-start ms-1 pt-1">Hanging swing chair</p>
+    <div class="price-sold d-flex justify-content-between align-items-center py-1">
+    <div class="text-start fs-6 ms-1">Rs:5,599</div>
+    <div class="text-start text-muted fs-6 me-1">764 Sold</div>
+    </div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll to Top Button -->
+  <button id="scrollToTopBtn" title="Go to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  <!-- WhatsApp Button -->
+  <a id="whatsappbuttonbottom" href="https://wa.me/1234567890" target="_blank" title="Chat on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"></script>
+    <script src="assest/js/main.js"></script>
+</body>
+
+</html>

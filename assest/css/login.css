@@ -1,0 +1,95 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    
+}
+
+a{
+    color: black;
+}
+
+a:hover{
+    color: blue;
+}
+
+body{
+      position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhJJS5E3pA4Klny6psdJ_PKeK0sKY_EH0vnQ&s');
+    background-size: cover;
+}
+
+.login-main{
+    width: 380px;
+    height: 530px;
+    background-color: azure;
+    border-radius: 20px;
+    box-shadow: 0px 0px 1000px orange;
+}
+
+.login-head{
+    text-align: center;
+    font-size: 2rem;
+    color: navy;
+    font-weight: bolder;
+    padding-top: 1rem;
+}
+
+form{
+    padding: 1rem;
+}
+
+label{
+    color: black;
+    text-align: center;
+    font-weight: bolder;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+input{
+    width: 100%;
+    height: 2.5rem;
+    padding-left: 10px;
+    outline: none;
+    margin-bottom: 1rem;
+}
+
+.icon-login-1{
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: orange;
+    color: navy;
+    font-size: 1.5rem;
+}
+
+.icon-login-2{
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: orange;
+    color: navy;
+    font-size: 1.5rem;
+    margin-left: 1rem;
+    transition: all;
+    transition-timing-function: ease-in-out;
+}
+
+.icon-login-1:hover{
+    transform: translateY(2px);
+    background-color: orangered;
+}
+
+.icon-login-2:hover{
+    transform: translateY(2px);
+    background-color: orangered;
+}
